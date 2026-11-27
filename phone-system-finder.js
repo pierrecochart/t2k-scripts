@@ -227,9 +227,9 @@ const T2K_SYS = {
 const T2K_VIDEOS = {
   mitel:     null,
   '3cx':     { type:'youtube', id:'8TfD-B3fKXw' },
-  horizon:   { type:'wistia',  id:'innvsb7xi4'  },
-  webex:     { type:'wistia',  id:'lb9ykdf4hj'  },
-  phoneline: { type:'wistia',  id:'5qy1vfqfy7'  },
+  horizon:   { type:'youtube', id:'De7JdwtHlNU' },
+  webex:     { type:'youtube', id:'erw9MQdQp6E' },
+  phoneline: { type:'youtube', id:'qM-7OAf52so' },
   flow:      null
 };
 
