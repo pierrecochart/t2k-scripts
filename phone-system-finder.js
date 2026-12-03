@@ -226,7 +226,7 @@ const T2K_SYS = {
 // null hides the "Watch overview" button for that system.
 const T2K_VIDEOS = {
   mitel:     null,
-  '3cx':     { type:'youtube', id:'8TfD-B3fKXw' },
+  '3cx':     { type:'youtube', id:'XCy02C8-q2Y' },
   horizon:   { type:'youtube', id:'De7JdwtHlNU' },
   webex:     { type:'youtube', id:'erw9MQdQp6E' },
   phoneline: { type:'youtube', id:'qM-7OAf52so' },
